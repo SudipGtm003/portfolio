@@ -725,6 +725,31 @@ textarea {
   resize: vertical;
 }
 
+/* Spam trap - hidden from real visitors */
+.form-honey {
+  display: none;
+}
+
+.form-status {
+  min-height: 1.4em;
+  margin-top: 2px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.form-status.success {
+  color: #22c55e;
+}
+
+.form-status.error {
+  color: #f87171;
+}
+
+.contact-form button[disabled] {
+  opacity: 0.7;
+  cursor: wait;
+}
+
 small {
   color: var(--muted);
 }

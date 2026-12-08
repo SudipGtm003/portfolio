@@ -65,9 +65,56 @@ if (photoCard && profileImage) {
 
 const form = document.getElementById('contactForm');
 if (form) {
-  form.addEventListener('submit', () => {
-    const btn = form.querySelector('button');
-    if (btn) btn.innerHTML = 'Sending...';
+  const formStatus = document.getElementById('formStatus');
+  const submitButton = form.querySelector('button[type="submit"]');
+  const defaultButtonLabel = submitButton ? submitButton.textContent.trim() : 'Send Message';
+
+  const setStatus = (message, type) => {
+    if (!formStatus) return;
+    formStatus.textContent = message;
+    formStatus.className = `form-status${type ? ` ${type}` : ''}`;
+  };
+
+  form.addEventListener('submit', async event => {
+    // Send through FormSubmit's AJAX endpoint so we can show real feedback
+    event.preventDefault();
+
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = 'Sending...';
+    }
+    setStatus('', '');
+
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/sudipgautam210@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      });
+
+      const data = await response.json().catch(() => ({}));
+      const sent = response.ok && String(data.success) === 'true';
+
+      if (!sent) {
+        throw new Error(data.message || 'Send failed');
+      }
+
+      form.reset();
+      setStatus('Message sent! I will get back to you soon. ✓', 'success');
+    } catch (error) {
+      setStatus(
+        'Could not send right now. Please email sudipgautam210@gmail.com or message on WhatsApp.',
+        'error'
+      );
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = defaultButtonLabel;
+      }
+    }
   });
 }
 
