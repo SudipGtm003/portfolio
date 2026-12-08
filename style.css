@@ -505,6 +505,87 @@ h2 {
   color: var(--text);
 }
 
+/* Project image gallery (end of description) */
+.project-modal-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 4px 0 18px;
+}
+
+.project-modal-gallery:empty {
+  display: none;
+}
+
+.gallery-thumb {
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.gallery-thumb img {
+  display: block;
+  width: 100%;
+  height: 92px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.gallery-thumb:hover,
+.gallery-thumb:focus-visible {
+  transform: translateY(-4px);
+  border-color: rgba(56, 189, 248, 0.65);
+}
+
+/* Full view lightbox */
+.image-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(8, 17, 31, 0.88);
+  backdrop-filter: blur(6px);
+}
+
+.image-lightbox.open {
+  display: flex;
+}
+
+.image-lightbox img {
+  max-width: min(1100px, 94vw);
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.image-lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.image-lightbox-close:hover {
+  color: var(--brand);
+}
+
 .contact-info {
   display: grid;
   gap: 16px;
@@ -547,6 +628,48 @@ h2 {
 
 .contact-info span {
   word-break: break-word;
+}
+
+.contact-info-more {
+  display: none;
+  gap: 16px;
+}
+
+.contact-info.expanded .contact-info-more {
+  display: grid;
+}
+
+.contact-info-toggle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px 18px;
+  border-radius: 18px;
+
+  background: transparent;
+  border: 1px dashed var(--line);
+  color: var(--muted);
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.contact-info-toggle:hover {
+  background: rgba(56, 189, 248, 0.08);
+  color: var(--brand);
+  transform: translateX(8px);
+}
+
+.contact-info-toggle i {
+  transition: transform 0.3s ease;
+}
+
+.contact-info.expanded .contact-info-toggle i {
+  transform: rotate(180deg);
 }
 
 .fa-whatsapp {
@@ -720,6 +843,23 @@ footer {
     flex-direction: column;
   }
 
+  .project-modal-gallery {
+    gap: 8px;
+  }
+
+  .gallery-thumb img {
+    height: 72px;
+  }
+
+  .image-lightbox {
+    padding: 12px;
+  }
+
+  .image-lightbox-close {
+    top: 10px;
+    right: 12px;
+  }
+
   .project-modal-actions .btn.primary {
     width: 100%;
     justify-content: center;
@@ -729,7 +869,8 @@ footer {
     padding: 76px 6%;
   }
 
-  .contact-info a {
+  .contact-info a,
+  .contact-info-toggle {
     padding: 12px;
     font-size: 0.92rem;
   }
@@ -754,7 +895,8 @@ footer {
     padding: 76px 6%;
   }
 
-  .contact-info a {
+  .contact-info a,
+  .contact-info-toggle {
     padding: 12px;
     font-size: 0.92rem;
   }

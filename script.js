@@ -71,6 +71,18 @@ if (form) {
   });
 }
 
+// Show only main contacts; expand the rest on arrow click
+const contactInfo = document.getElementById('contactInfo');
+const contactInfoToggle = document.getElementById('contactInfoToggle');
+
+if (contactInfo && contactInfoToggle) {
+  contactInfoToggle.addEventListener('click', () => {
+    const expanded = contactInfo.classList.toggle('expanded');
+    contactInfoToggle.setAttribute('aria-expanded', String(expanded));
+    contactInfoToggle.querySelector('span').textContent = expanded ? 'Fewer contacts' : 'More contacts';
+  });
+}
+
 // Project card click -> show details on same page (modal)
 const projectCards = document.querySelectorAll('.project-card');
 const projectModal = document.getElementById('projectModal');
@@ -102,14 +114,43 @@ const projects = {
       'Designed a bilingual learning experience supporting Nepali and English languages for beginners and astrology enthusiasts.',
       'Planned a certificate-based learning system with free learning resources and login-based access to paid courses.'
     ],
-    link: 'https://github.com/SudipGtm003/vedic-astrology-knowledge-based-website'
+    link: 'https://github.com/SudipGtm003/vedic-astrology-knowledge-based-website',
+    images: [
+      { src: 'assets/vedic-graha.png', alt: 'ग्रह (Grahas) topic page of the Vedic Astrology Learning Platform' },
+      { src: 'assets/vedic-nakshatra.png', alt: 'नक्षत्र (Nakshatras) topic page of the Vedic Astrology Learning Platform' },
+      { src: 'assets/vedic-rashi.png', alt: 'राशि / राशि चक्र (Rashis) topic page of the Vedic Astrology Learning Platform' }
+    ]
   }
 };
 
 const modalProjectDate = document.getElementById('modalProjectDate');
 const modalProjectTitle = document.getElementById('modalProjectTitle');
 const modalProjectDetails = document.getElementById('modalProjectDetails');
+const modalProjectGallery = document.getElementById('modalProjectGallery');
 const modalProjectActions = document.getElementById('modalProjectActions');
+
+const imageLightbox = document.getElementById('imageLightbox');
+const imageLightboxImg = document.getElementById('imageLightboxImg');
+const imageLightboxClose = document.getElementById('imageLightboxClose');
+
+const openLightbox = (src, alt) => {
+  if (!imageLightbox || !imageLightboxImg) return;
+  imageLightboxImg.src = src;
+  imageLightboxImg.alt = alt || '';
+  imageLightbox.classList.add('open');
+  imageLightbox.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+};
+
+const closeLightbox = () => {
+  if (!imageLightbox || !imageLightboxImg) return;
+  imageLightbox.classList.remove('open');
+  imageLightbox.setAttribute('aria-hidden', 'true');
+  imageLightboxImg.src = '';
+  if (!projectModal || projectModal.style.display !== 'flex') {
+    document.body.style.overflow = '';
+  }
+};
 
 const openProjectModal = (event) => {
   const card = event.currentTarget;
@@ -126,6 +167,18 @@ const openProjectModal = (event) => {
   if (modalProjectDetails) {
     modalProjectDetails.innerHTML = project.details
       .map(detail => `<li>${detail}</li>`)
+      .join('');
+  }
+
+  // Render image gallery at the end of the description
+  if (modalProjectGallery) {
+    modalProjectGallery.innerHTML = (project.images || [])
+      .map(
+        image => `
+        <button type="button" class="gallery-thumb" data-src="${image.src}" aria-label="View full size: ${image.alt}">
+          <img src="${image.src}" alt="${image.alt}" />
+        </button>`
+      )
       .join('');
   }
 
@@ -155,6 +208,23 @@ const closeProjectModal = () => {
   }
 };
 
+// Gallery thumbnail -> full view lightbox
+if (modalProjectGallery) {
+  modalProjectGallery.addEventListener('click', event => {
+    const thumb = event.target.closest('.gallery-thumb');
+    if (!thumb) return;
+    openLightbox(thumb.dataset.src, thumb.querySelector('img').alt);
+  });
+}
+
+if (imageLightbox) {
+  imageLightbox.addEventListener('click', event => {
+    if (event.target === imageLightbox || event.target === imageLightboxClose) {
+      closeLightbox();
+    }
+  });
+}
+
 projectCards.forEach(card => {
   card.addEventListener('click', openProjectModal);
 
@@ -183,7 +253,14 @@ if (modalBackdrop) {
 }
 
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && projectModal && projectModal.style.display === 'flex') {
+  if (event.key !== 'Escape') return;
+
+  if (imageLightbox && imageLightbox.classList.contains('open')) {
+    closeLightbox();
+    return;
+  }
+
+  if (projectModal && projectModal.style.display === 'flex') {
     closeProjectModal();
   }
 });

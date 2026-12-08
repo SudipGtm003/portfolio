@@ -270,10 +270,17 @@
           <p class="date" id="modalProjectDate">Latest project</p>
           <h2 id="modalProjectTitle">Project Title</h2>
           <ul id="modalProjectDetails" class="project-details"></ul>
+          <div class="project-modal-gallery" id="modalProjectGallery"></div>
           <div class="project-modal-actions" id="modalProjectActions"></div>
         </div>
       </div>
     </section>
+
+    <!-- Full view lightbox for project images -->
+    <div class="image-lightbox" id="imageLightbox" aria-hidden="true">
+      <button class="image-lightbox-close" id="imageLightboxClose" aria-label="Close image">&times;</button>
+      <img id="imageLightboxImg" src="" alt="" />
+    </div>
 
     <section class="section contact" id="contact">
       <div class="section-heading">
@@ -282,15 +289,10 @@
       </div>
 
       <div class="contact-grid">
-        <div class="contact-info">
+        <div class="contact-info" id="contactInfo">
           <a href="mailto:sudipgautam003@gmail.com">
             <i class="fa-solid fa-envelope"></i>
             <span>Email</span>
-          </a>
-
-          <a href="https://wa.me/9779815068928" target="_blank" rel="noreferrer">
-            <i class="fa-brands fa-whatsapp"></i>
-            <span>WhatsApp</span>
           </a>
 
           <a href="https://github.com/SudipGtm003" target="_blank" rel="noreferrer">
@@ -302,6 +304,29 @@
             <i class="fa-brands fa-linkedin-in"></i>
             <span>LinkedIn</span>
           </a>
+
+          <button
+            type="button"
+            class="contact-info-toggle"
+            id="contactInfoToggle"
+            aria-expanded="false"
+            aria-controls="contactInfoMore"
+          >
+            <i class="fa-solid fa-chevron-down"></i>
+            <span>More contacts</span>
+          </button>
+
+          <div class="contact-info-more" id="contactInfoMore">
+            <a href="https://wa.me/9779815068928" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+
+            <a href="https://www.instagram.com/sudipgtm003/" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+          </div>
         </div>
 
         <form
