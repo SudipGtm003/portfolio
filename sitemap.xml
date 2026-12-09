@@ -23,4 +23,11 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 </image:image>
 
 </url>
+
+<url>
+<loc>https://sudipgautam.info.np/consultation.html</loc>
+<lastmod>2026-12-09</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
 </urlset>

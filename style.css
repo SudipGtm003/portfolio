@@ -411,6 +411,30 @@ h2 {
   line-height: 1.7;
 }
 
+/* Vedic Astrology card -> consultation page */
+.service-card {
+  cursor: pointer;
+}
+
+.service-card-link {
+  margin-top: 16px;
+}
+
+.service-card-link i {
+  margin-left: 8px;
+  font-size: 0.85em;
+  transition: transform 0.25s ease;
+}
+
+.service-card:hover .service-card-link i {
+  transform: translateX(4px);
+}
+
+.consultation-note {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
 .project-link {
   margin-top: 18px;
   width: fit-content;
@@ -748,6 +772,66 @@ textarea {
 .contact-form button[disabled] {
   opacity: 0.7;
   cursor: wait;
+}
+
+/* Consultation form fields */
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.field-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.calendar-select {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--field-bg);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 3px 7px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.calendar-select:hover,
+.calendar-select:focus {
+  border-color: var(--brand);
+  outline: none;
+}
+
+.dob-hint {
+  font-size: 0.82rem;
+  color: var(--muted);
+  min-height: 1.1em;
+  margin: -4px 0 0;
+}
+
+.dob-hint.invalid {
+  color: #f87171;
+}
+
+@media (max-width: 480px) {
+  .field-row {
+    grid-template-columns: 1fr;
+  }
 }
 
 small {

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Request a Vedic astrology consultation with Sudip Gautam — Janma Kundali, dasha analysis and traditional Jyotish guidance from Nepal.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08111f" />
+
+  <title>Astrology Consultation | Sudip Gautam</title>
+  <link rel="icon" type="image/png" href="/974777.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="canonical" href="https://sudipgautam.info.np/consultation.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sudip Gautam" />
+  <meta property="og:title" content="Astrology Consultation | Sudip Gautam" />
+  <meta property="og:description" content="Request a Vedic astrology consultation — Janma Kundali, dasha analysis and traditional Jyotish guidance." />
+  <meta property="og:url" content="https://sudipgautam.info.np/consultation.html" />
+  <meta property="og:image" content="https://sudipgautam.info.np/assets/sudip-gautam.jpg" />
+  <meta property="og:image:alt" content="Sudip Gautam" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Astrology Consultation | Sudip Gautam" />
+  <meta name="twitter:description" content="Request a Vedic astrology consultation — Janma Kundali, dasha analysis and traditional Jyotish guidance." />
+  <meta name="twitter:image" content="https://sudipgautam.info.np/assets/sudip-gautam.jpg" />
+  <meta name="twitter:image:alt" content="Sudip Gautam" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="background-orbs" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Sudip<span>.</span></a>
+
+    <button class="menu-btn" aria-label="Open menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="nav-links">
+      <a href="index.html#about">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#blog">Blog</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section contact" id="consultation">
+      <div class="section-heading">
+        <p class="eyebrow">Vedic Astrology</p>
+        <h2>Request a consultation.</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="consultation-note">
+            Fill the form with your <strong>name, date of birth, exact birth time
+            and birth place</strong> — I will get back to you on the contact number
+            you provide.
+          </p>
+
+          <a href="mailto:sudipgautam003@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Email</span>
+          </a>
+
+          <a href="https://wa.me/9779815068928" target="_blank" rel="noreferrer">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>WhatsApp</span>
+          </a>
+
+          <a href="index.html#services">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Back to services</span>
+          </a>
+        </div>
+
+        <form
+          class="contact-form js-contact-form"
+          id="vedicForm"
+          action="https://formsubmit.co/sudipgautam210@gmail.com"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="Astrology Consultation - Sudip Gautam Portfolio" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="https://sudipgautam.info.np/consultation.html" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <div class="field">
+            <label for="fullName">Name</label>
+            <input type="text" id="fullName" name="name" placeholder=" Your full name" required />
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <div class="field-head">
+                <label for="dob">Date of birth</label>
+
+                <select id="dobCalendar" class="calendar-select" name="calendar" aria-label="Calendar for date of birth">
+                  <option value="AD" selected>AD</option>
+                  <option value="BS">BS</option>
+                </select>
+              </div>
+
+              <input type="date" id="dob" required aria-describedby="dobHint" />
+              <input type="hidden" name="date_of_birth" id="dobValue" />
+              <p class="dob-hint" id="dobHint" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="birthTime">Time of birth</label>
+              <input type="time" id="birthTime" name="birth_time" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="birthPlace">Birth place</label>
+            <input type="text" id="birthPlace" name="birth_place" placeholder=" City / District / Country" required />
+          </div>
+
+          <div class="field">
+            <label for="contactNumber">Contact number</label>
+            <input type="tel" id="contactNumber" name="phone" placeholder=" 98XXXXXXXX" required />
+          </div>
+
+          <button class="btn primary" type="submit">
+            Request Consultation
+          </button>
+
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Sudip Gautam. Designed with care.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/nepali-date-converter@3.4.2/dist/nepali-date-converter.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

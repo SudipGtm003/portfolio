@@ -63,9 +63,140 @@ if (photoCard && profileImage) {
   });
 }
 
-const form = document.getElementById('contactForm');
-if (form) {
-  const formStatus = document.getElementById('formStatus');
+// Service card -> open the consultation page with the form
+document.querySelectorAll('.service-card[data-href]').forEach(card => {
+  card.addEventListener('click', event => {
+    if (event.target.closest('a')) return; // the link navigates on its own
+    window.location.href = card.dataset.href;
+  });
+
+  card.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      window.location.href = card.dataset.href;
+    }
+  });
+});
+
+// Date of birth: choose between AD (Gregorian) and BS (Bikram Sambat) calendar
+const dobInput = document.getElementById('dob');
+const dobCalendar = document.getElementById('dobCalendar');
+const dobValue = document.getElementById('dobValue');
+const dobHint = document.getElementById('dobHint');
+const BS_YEAR_MIN = 2000;
+const BS_YEAR_MAX = 2090;
+
+const pad2 = value => String(value).padStart(2, '0');
+
+const bsToAd = bs => {
+  if (typeof NepaliDate === 'undefined') return null;
+  try {
+    const adDate = new NepaliDate(bs).toJsDate();
+    return `${adDate.getFullYear()}-${pad2(adDate.getMonth() + 1)}-${pad2(adDate.getDate())}`;
+  } catch (error) {
+    return null;
+  }
+};
+
+const adToBs = adIso => {
+  if (typeof NepaliDate === 'undefined' || !/^\d{4}-\d{2}-\d{2}$/.test(adIso)) return null;
+  try {
+    const [year, month, day] = adIso.split('-').map(Number);
+    return new NepaliDate(new Date(year, month - 1, day)).format('YYYY-MM-DD');
+  } catch (error) {
+    return null;
+  }
+};
+
+const parseBsDate = value => {
+  const match = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(String(value).trim());
+  if (!match) return null;
+
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+
+  if (year < BS_YEAR_MIN || year > BS_YEAR_MAX || month < 1 || month > 12 || day < 1) return null;
+
+  const bs = `${year}-${pad2(month)}-${pad2(day)}`;
+  const ad = bsToAd(bs);
+
+  // Round trip catches days that do not exist in that BS month
+  if (!ad || adToBs(ad) !== bs) return null;
+
+  return { bs, ad };
+};
+
+const updateDobHint = () => {
+  if (!dobHint || !dobInput || !dobCalendar) return;
+
+  const value = dobInput.value.trim();
+  let message = '';
+  let invalid = false;
+
+  if (value) {
+    if (dobCalendar.value === 'BS') {
+      const parsed = parseBsDate(value);
+      invalid = !parsed;
+      message = parsed ? `= ${parsed.ad} (AD)` : 'Enter a valid BS date as YYYY-MM-DD';
+    } else {
+      const bs = adToBs(value);
+      message = bs ? `= ${bs} (BS)` : '';
+    }
+  }
+
+  dobHint.textContent = message;
+  dobHint.classList.toggle('invalid', invalid);
+};
+
+const syncDobField = () => {
+  if (!dobInput || !dobCalendar) return;
+
+  const useBs = dobCalendar.value === 'BS';
+  dobInput.type = useBs ? 'text' : 'date';
+
+  if (useBs) {
+    dobInput.placeholder = ' YYYY-MM-DD';
+  } else {
+    dobInput.placeholder = '';
+  }
+
+  updateDobHint();
+};
+
+if (dobInput && dobCalendar) {
+  dobCalendar.addEventListener('change', syncDobField);
+  dobInput.addEventListener('input', updateDobHint);
+  syncDobField();
+}
+
+// Write the formatted date of birth into the hidden field the form submits
+const prepareDobField = form => {
+  if (!dobInput || !dobCalendar || !dobValue || !form.contains(dobInput)) return true;
+
+  if (!dobInput.value.trim()) {
+    dobValue.value = '';
+    return true;
+  }
+
+  if (dobCalendar.value === 'BS') {
+    const parsed = parseBsDate(dobInput.value);
+    if (!parsed) {
+      updateDobHint();
+      return 'Enter a valid date of birth (BS: YYYY-MM-DD).';
+    }
+    dobValue.value = `${parsed.bs} (BS) = ${parsed.ad} (AD)`;
+    return true;
+  }
+
+  const bs = adToBs(dobInput.value);
+  dobValue.value = bs ? `${dobInput.value} (AD) = ${bs} (BS)` : `${dobInput.value} (AD)`;
+  return true;
+};
+
+// Contact forms: Contact section + consultation page
+document.querySelectorAll('.js-contact-form').forEach(form => {
+  const formStatus = form.querySelector('.form-status');
   const submitButton = form.querySelector('button[type="submit"]');
   const defaultButtonLabel = submitButton ? submitButton.textContent.trim() : 'Send Message';
 
@@ -78,6 +209,13 @@ if (form) {
   form.addEventListener('submit', async event => {
     // Send through FormSubmit's AJAX endpoint so we can show real feedback
     event.preventDefault();
+
+    const dobIssue = prepareDobField(form);
+    if (dobIssue !== true) {
+      setStatus(dobIssue, 'error');
+      if (dobInput) dobInput.focus();
+      return;
+    }
 
     if (submitButton) {
       submitButton.disabled = true;
@@ -103,6 +241,7 @@ if (form) {
       }
 
       form.reset();
+      syncDobField();
       setStatus('Message sent! I will get back to you soon. ✓', 'success');
     } catch (error) {
       setStatus(
@@ -116,7 +255,7 @@ if (form) {
       }
     }
   });
-}
+});
 
 // Show only main contacts; expand the rest on arrow click
 const contactInfo = document.getElementById('contactInfo');
