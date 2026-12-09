@@ -450,3 +450,4 @@ document.addEventListener('keydown', event => {
     closeProjectModal();
   }
 });
+
