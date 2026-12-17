@@ -306,6 +306,23 @@ const projects = {
       { src: 'assets/vedic-nakshatra.png', alt: 'नक्षत्र (Nakshatras) topic page of the Vedic Astrology Learning Platform' },
       { src: 'assets/vedic-rashi.png', alt: 'राशि / राशि चक्र (Rashis) topic page of the Vedic Astrology Learning Platform' }
     ]
+  },
+  paymentqr: {
+    date: 'Latest project',
+    title: 'Pay Profile — Payment QR Generator',
+    details: [
+      'Built Pay Profile, a local-first web app that generates and reads Nepal payment QR codes — Fonepay (Business QR), NepalPay (Business QR) and personal bank account QR.',
+      'Added a QR reader that scans an uploaded photo, screenshot or camera frame offline to show merchant details (merchant name, payment identifier, terminal ID, MCC, city) before paying.',
+      'Created a "scan to fill" flow that extracts details from an original Fonepay business QR and auto-fills the account settings form, with manual entry as a fallback.',
+      'Implemented account settings stored in browser localStorage only — no payment server or backend is used for QR generation and reading.',
+      'Added QR generation with amount (NPR) and remarks, PNG download, and a local generation history of created QR records.',
+      'Shipped it as an installable PWA so the tool can be added to a phone home screen and used offline.'
+    ],
+    link: 'https://sudipgtm003.github.io/paymentqrcodegenerator/',
+    images: [
+      { src: 'assets/payment-qr.png', alt: 'Pay Profile home with payment network and Fonepay account settings' },
+      { src: 'assets/payment-qr-generate.png', alt: 'Generate QR screen of Pay Profile showing amount, remarks and QR preview' }
+    ]
   }
 };
 
