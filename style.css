@@ -435,6 +435,133 @@ h2 {
   line-height: 1.7;
 }
 
+.section-lead {
+  margin-top: 18px;
+  max-width: 62ch;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+/* Consultation page: what's included, steps and FAQ */
+.consultation-meta {
+  margin-top: 22px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.consultation-meta strong {
+  color: var(--text);
+}
+
+.step-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  list-style: none;
+  counter-reset: step;
+}
+
+.step-list li {
+  position: relative;
+  counter-increment: step;
+  padding: 24px 24px 24px 78px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+}
+
+.step-list li::before {
+  content: counter(step);
+  position: absolute;
+  top: 24px;
+  left: 24px;
+
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+
+  border-radius: 50%;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid var(--line);
+
+  color: var(--brand);
+  font-weight: 800;
+}
+
+.step-list strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+}
+
+.step-list span {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  padding: 4px 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding: 18px 0;
+
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  color: var(--brand);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item summary h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.faq-item summary:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.faq-item p {
+  padding-bottom: 18px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
 .project-link {
   margin-top: 18px;
   width: fit-content;
@@ -847,6 +974,11 @@ footer {
   border-top: 1px solid var(--line);
 }
 
+.footer-meta {
+  margin-top: 8px;
+  font-size: 0.88rem;
+}
+
 @media (max-width: 1024px) {
   .cards {
     grid-template-columns: repeat(2, 1fr);
@@ -895,7 +1027,8 @@ footer {
 
   .hero,
   .about-grid,
-  .contact-grid {
+  .contact-grid,
+  .step-list {
     grid-template-columns: 1fr;
   }
 
