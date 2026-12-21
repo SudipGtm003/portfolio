@@ -562,6 +562,12 @@ h2 {
   line-height: 1.7;
 }
 
+.faq-item p a {
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .project-link {
   margin-top: 18px;
   width: fit-content;

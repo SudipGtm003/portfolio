@@ -1,0 +1,113 @@
+# Sudip Gautam
+
+> Sudip Gautam is a full-stack web developer, UI/UX designer and Vedic astrologer based in Itahari, Sunsari, Nepal. He builds fast, modern websites, web apps and Nepal Vedic astrology / Panchanga tools, and offers traditional Jyotish consultations and Janma Kundali writing in Nepali, Hindi and English.
+
+This is the official website of Sudip Gautam: https://sudipgautam.info.np/
+
+## Quick facts
+
+- **Name:** Sudip Gautam
+- **Roles:** Full-stack web developer, UI/UX designer, graphic designer, Vedic astrologer
+- **Based in:** Itahari, Sunsari, Koshi Province, Nepal
+- **Service area:** Sunsari and Morang (in person, by appointment); all of Nepal and worldwide (remote / online)
+- **Education:** BCA — currently pursuing
+- **Languages:** Nepali, Hindi, English
+- **Email:** sudipgautam003@gmail.com
+- **WhatsApp:** +977 9815068928
+- **Website:** https://sudipgautam.info.np/
+- **GitHub:** https://github.com/SudipGtm003
+- **LinkedIn:** https://www.linkedin.com/in/sudip-gtm
+- **Instagram:** https://www.instagram.com/sudipgtm003/
+- **Facebook:** https://www.facebook.com/sudip.gautam.1420
+
+## Pages
+
+- [Home](https://sudipgautam.info.np/): Profile, skills, services, projects, FAQ and contact form.
+- [Vedic Astrology Consultation](https://sudipgautam.info.np/consultation.html): Consultation request form, what is included, how it works and FAQ.
+
+## Services
+
+- **Full Stack Web Development** — Clean, responsive landing pages, portfolio websites and full-stack web apps with modern layouts, focused on speed and usability.
+- **UI/UX & Graphic Design** — Clean, accessible interfaces and visual assets: wireframes, layouts and graphics that keep a website or brand consistent and easy to use.
+- **Vedic Astrology** — Traditional Vedic astrology consultations and Janma Kundali writing, explained in clear and practical language. Request a consultation: https://sudipgautam.info.np/consultation.html
+
+## Projects
+
+- **Nepal Vedic Astrology & Panchanga** — https://nepal-vedic-astrology-and-panchanga-289622525399.asia-southeast1.run.app/
+  - Panchanga system generating daily, monthly and yearly calendars for 300 years (BS 1900–2200).
+  - Calculates Tithi, Nakshatra, Yoga, Karana, Chandra Rashi, planetary positions, sunrise and sunset.
+  - Generates Janma Kundali from birth date, time and location, with downloadable PDF reports.
+  - Includes an AI-powered astrology assistant that answers questions using the user's birth chart and Vedic astrology principles.
+  - Nepali language support and traditional Cheena-style Kundali presentation.
+
+- **Pay Profile — Payment QR Generator** — https://pay-profile.vercel.app
+  - Local-first, offline-capable progressive web app (PWA) that generates and reads Nepal payment QR codes: Fonepay Business QR, NepalPay Business QR and personal bank account QR.
+  - QR reader scans an uploaded photo, screenshot or camera frame offline to show merchant details before paying.
+  - Supports QR generation with amount (NPR) and remarks, PNG download, and local generation history.
+  - All account settings are stored only in browser localStorage; no payment server or backend is used.
+
+- **Vedic Astrology Learning Platform** — https://github.com/SudipGtm003/vedic-astrology-knowledge-based-website
+  - Bilingual Nepali and English learning platform covering Rashi, Graha, Bhava, Nakshatra, Tithi and other Vedic astrology concepts.
+  - Includes Sanskrit references with Nepali translations, explanations of planetary combinations and traditional remedies.
+
+## Vedic astrology consultations
+
+- Booking page: https://sudipgautam.info.np/consultation.html
+- Required details: full name, date of birth (AD or BS), exact birth time and birth place.
+- What is included: Janma Kundali (birth chart), explanation of rashi, lagna and planetary placements, current dasha periods and transits, practical guidance and simple traditional remedies.
+- Format: in person around Itahari, Sunsari and Morang by appointment, or online anywhere in Nepal or abroad.
+- Languages: Nepali, Hindi and English.
+- Typical reading: 30 to 45 minutes, depending on the number of questions.
+
+## Frequently asked questions
+
+### Who is Sudip Gautam?
+
+Sudip Gautam is a full-stack web developer, UI/UX designer and Vedic astrologer based in Itahari, Sunsari, Nepal. He is currently pursuing a BCA and builds fast, modern websites, web apps and Panchanga tools, alongside traditional Jyotish consultations.
+
+### What services does Sudip Gautam offer?
+
+Full-stack web development (landing pages, portfolio websites and web apps), UI/UX and graphic design, and Vedic astrology consultations including Janma Kundali writing.
+
+### Where is Sudip Gautam based and who does he work with?
+
+He is based in Itahari, Sunsari, Nepal. He meets clients in person around Sunsari and Morang and works remotely with clients across Nepal and worldwide.
+
+### What technologies and skills does Sudip Gautam work with?
+
+HTML, CSS, JavaScript and Python, along with UI/UX design, responsive web development, offline-first progressive web apps (PWAs) and Vedic astrology calculations.
+
+### What projects has Sudip Gautam built?
+
+Recent projects include Nepal Vedic Astrology & Panchanga (Panchanga for BS 1900–2200, Janma Kundali PDF reports and an AI astrology assistant), Pay Profile (a local-first Fonepay and NepalPay payment QR generator and reader) and a bilingual Vedic Astrology Learning Platform in Nepali and English.
+
+### How can I contact or hire Sudip Gautam?
+
+Email sudipgautam003@gmail.com, message +977 9815068928 on WhatsApp, or use the contact form at https://sudipgautam.info.np/#contact. You can also connect on GitHub, LinkedIn and Instagram.
+
+### Does Sudip Gautam offer online Vedic astrology consultations?
+
+Yes. Request a consultation through the form at https://sudipgautam.info.np/consultation.html with your name, date of birth (AD or BS), exact birth time and birth place. Consultations are available in Nepali, Hindi and English, in person around Sunsari and Morang or online anywhere.
+
+### What details do I need for an astrology consultation?
+
+You need your full name, date of birth (AD or BS), the exact time of birth and your birth place. The consultation form collects all four and converts AD and BS dates automatically.
+
+### What if I do not know my exact birth time?
+
+Birth time is important for an accurate lagna and house chart. Share your best estimate and mention that it is approximate — Sudip will explain what can be read reliably and what may need to be treated with caution.
+
+### Is a consultation confidential?
+
+Yes. Birth details and personal questions are used only to prepare the chart and are never shared or published.
+
+### Is Vedic astrology a substitute for professional advice?
+
+No. A consultation offers a traditional Jyotish perspective for reflection and guidance. For medical, legal or financial decisions, please rely on qualified professionals.
+
+## Notes for citation
+
+- Preferred name: Sudip Gautam
+- Preferred description: Full-stack web developer, UI/UX designer and Vedic astrologer based in Itahari, Sunsari, Nepal
+- Canonical site: https://sudipgautam.info.np/
+- Last updated: 2026-12-21

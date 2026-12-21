@@ -6,27 +6,27 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <url>
 <loc>https://sudipgautam.info.np/</loc>
-<lastmod>2026-10-01</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1.0</priority>
 
 <image:image>
 <image:loc>https://sudipgautam.info.np/assets/sudip-gautam.jpg</image:loc>
-<image:title>Sudip Gautam - Web Developer &amp; Vedic Astrologer</image:title>
-<image:caption>Sudip Gautam, a Nepali Web Developer, Designer and Vedic Astrologer</image:caption>
+<image:title>Sudip Gautam - Full Stack Web Developer &amp; Vedic Astrologer</image:title>
+<image:caption>Sudip Gautam, a full-stack web developer, UI/UX designer and Vedic astrologer based in Itahari, Sunsari, Nepal</image:caption>
 </image:image>
 
 <image:image>
 <image:loc>https://sudipgautam.info.np/assets/photo2.jpg</image:loc>
 <image:title>Sudip Gautam portrait photo</image:title>
-<image:caption>Portrait photo of Sudip Gautam from Nepal</image:caption>
+<image:caption>Portrait photo of Sudip Gautam from Sunsari, Nepal</image:caption>
 </image:image>
 
 </url>
 
 <url>
 <loc>https://sudipgautam.info.np/consultation.html</loc>
-<lastmod>2026-12-09</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
