@@ -27,7 +27,6 @@ This is the official website of Sudip Gautam: https://sudipgautam.info.np/
 ## Services
 
 - **Full Stack Web Development** — Clean, responsive landing pages, portfolio websites and full-stack web apps with modern layouts, focused on speed and usability.
-- **UI/UX & Graphic Design** — Clean, accessible interfaces and visual assets: wireframes, layouts and graphics that keep a website or brand consistent and easy to use.
 - **Vedic Astrology** — Traditional Vedic astrology consultations and Janma Kundali writing, explained in clear and practical language. Request a consultation: https://sudipgautam.info.np/consultation.html
 
 ## Projects
@@ -45,7 +44,7 @@ This is the official website of Sudip Gautam: https://sudipgautam.info.np/
   - Supports QR generation with amount (NPR) and remarks, PNG download, and local generation history.
   - All account settings are stored only in browser localStorage; no payment server or backend is used.
 
-- **Vedic Astrology Learning Platform** — https://github.com/SudipGtm003/vedic-astrology-knowledge-based-website
+- **Vedic Astrology Learning Platform** — https://vedicastro.infinityfree.me/views/learn.php
   - Bilingual Nepali and English learning platform covering Rashi, Graha, Bhava, Nakshatra, Tithi and other Vedic astrology concepts.
   - Includes Sanskrit references with Nepali translations, explanations of planetary combinations and traditional remedies.
 
@@ -66,7 +65,7 @@ Sudip Gautam is a full-stack web developer, UI/UX designer and Vedic astrologer 
 
 ### What services does Sudip Gautam offer?
 
-Full-stack web development (landing pages, portfolio websites and web apps), UI/UX and graphic design, and Vedic astrology consultations including Janma Kundali writing.
+Full-stack web development (landing pages, portfolio websites and web apps) and Vedic astrology consultations including Janma Kundali writing.
 
 ### Where is Sudip Gautam based?
 

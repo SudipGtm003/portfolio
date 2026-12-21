@@ -300,7 +300,7 @@ const projects = {
       'Designed a bilingual learning experience supporting Nepali and English languages for beginners and astrology enthusiasts.',
       'Planned a certificate-based learning system with free learning resources and login-based access to paid courses.'
     ],
-    link: 'https://github.com/SudipGtm003/vedic-astrology-knowledge-based-website',
+    link: 'https://vedicastro.infinityfree.me/views/learn.php',
     images: [
       { src: 'assets/vedic-graha.png', alt: 'ग्रह (Grahas) topic page of the Vedic Astrology Learning Platform' },
       { src: 'assets/vedic-nakshatra.png', alt: 'नक्षत्र (Nakshatras) topic page of the Vedic Astrology Learning Platform' },
