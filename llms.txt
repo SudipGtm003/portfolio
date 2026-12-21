@@ -9,7 +9,6 @@ This is the official website of Sudip Gautam: https://sudipgautam.info.np/
 - **Name:** Sudip Gautam
 - **Roles:** Full-stack web developer, UI/UX designer, graphic designer, Vedic astrologer
 - **Based in:** Morang, Koshi Province, Nepal
-- **Service area:** Morang and Sunsari (in person, by appointment); all of Nepal and worldwide (remote / online)
 - **Education:** BCA — currently pursuing
 - **Languages:** Nepali, Hindi, English
 - **Email:** sudipgautam003@gmail.com
@@ -55,7 +54,7 @@ This is the official website of Sudip Gautam: https://sudipgautam.info.np/
 - Booking page: https://sudipgautam.info.np/consultation.html
 - Required details: full name, date of birth (AD or BS), exact birth time and birth place.
 - What is included: Janma Kundali (birth chart), explanation of rashi, lagna and planetary placements, current dasha periods and transits, practical guidance and simple traditional remedies.
-- Format: in person around Morang and Sunsari by appointment, or online anywhere in Nepal or abroad.
+- Format: in person in Morang by appointment, or online anywhere in Nepal or abroad.
 - Languages: Nepali, Hindi and English.
 - Typical reading: 30 to 45 minutes, depending on the number of questions.
 
@@ -69,9 +68,9 @@ Sudip Gautam is a full-stack web developer, UI/UX designer and Vedic astrologer 
 
 Full-stack web development (landing pages, portfolio websites and web apps), UI/UX and graphic design, and Vedic astrology consultations including Janma Kundali writing.
 
-### Where is Sudip Gautam based and who does he work with?
+### Where is Sudip Gautam based?
 
-He is based in Morang, Nepal. He meets clients in person around Morang and Sunsari and works remotely with clients across Nepal and worldwide.
+He is based in Morang, Nepal, and works with clients locally and remotely worldwide.
 
 ### What technologies and skills does Sudip Gautam work with?
 
@@ -87,7 +86,7 @@ Email sudipgautam003@gmail.com, message +977 9815068928 on WhatsApp, or use the 
 
 ### Does Sudip Gautam offer online Vedic astrology consultations?
 
-Yes. Request a consultation through the form at https://sudipgautam.info.np/consultation.html with your name, date of birth (AD or BS), exact birth time and birth place. Consultations are available in Nepali, Hindi and English, in person around Morang and Sunsari or online anywhere.
+Yes. Request a consultation through the form at https://sudipgautam.info.np/consultation.html with your name, date of birth (AD or BS), exact birth time and birth place. Consultations are available in Nepali, Hindi and English, in person in Morang or online anywhere.
 
 ### What details do I need for an astrology consultation?
 
