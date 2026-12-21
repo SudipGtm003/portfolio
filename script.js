@@ -318,7 +318,7 @@ const projects = {
       'Added QR generation with amount (NPR) and remarks, PNG download, and a local generation history of created QR records.',
       'Shipped it as an installable PWA so the tool can be added to a phone home screen and used offline.'
     ],
-    link: 'https://sudipgtm003.github.io/paymentqrcodegenerator/',
+    link: 'https://pay-profile.vercel.app',
     images: [
       { src: 'assets/payment-qr.png', alt: 'Pay Profile home with payment network and Fonepay account settings' },
       { src: 'assets/payment-qr-generate.png', alt: 'Generate QR screen of Pay Profile showing amount, remarks and QR preview' }
